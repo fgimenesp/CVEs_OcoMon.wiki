@@ -13,4 +13,5 @@ The second vulnerability was SQL Injection - Time Based Error
 This vulnerability happens during the search process "Inventario -> Filtros Avançados"
 
 ![CODE_SQLi_01](https://github.com/user-attachments/assets/e7363232-a573-423b-981a-49bae1909e2d)
-![SQL_01](https://github.com/user-attachments/assets/4fdde481-75a8-409b-997a-9d95d049560f)
+![Evidencia_sql_01_sleep](https://github.com/user-attachments/assets/aa2ba11e-f75e-49f8-b855-5f7de188d622)
+
